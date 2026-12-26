@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "android": "2.2091" },
+    "id": "yourname.macro-buffer",
+    "name": "Macro Buffer",
+    "version": "v1.0.0",
+    "developer": "yourname",
+    "description": "Buffers early inputs to the ticks of a .gdr2 macro"
+}

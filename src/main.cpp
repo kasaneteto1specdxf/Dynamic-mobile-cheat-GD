@@ -217,8 +217,8 @@ class $modify(MBGameLayer, GJBaseGameLayer) {
 };
 
 class $modify(MBPlayLayer, PlayLayer) {
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         auto saved = Mod::get()->getSavedValue<std::string>("macro-path", "");
         if (g_replay.inputs.empty() && !saved.empty()) loadReplay(asp::fs::Path(saved));
         return true;
